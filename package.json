@@ -23,26 +23,26 @@
     "scenario": "node scripts/scenario.ts"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.6",
+    "@astrojs/markdown-satteri": "^0.4.10",
     "@fontsource/lxgw-wenkai-tc": "^5.3.1",
-    "astro": "^7.4.7",
+    "astro": "^7.4.13",
     "satteri": "^0.11.7",
     "zod": "^4.6.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^24.19.2",
-    "eslint": "^10.13.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "globals": "^17.13.0",
-    "prettier": "^3.9.10",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1",
-    "vitest": "^5.0.2",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   }
 }
